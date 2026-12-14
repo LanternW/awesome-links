@@ -176,6 +176,7 @@
 - [Codecrafters](https://codecrafters.io) — build your own Redis, Docker, Git, and more through guided real-world coding challenges.
 - [Cobalt](https://cobalt.tools) — free, open-source tool for downloading video and audio from social platforms and websites.
 - [Repolyze](https://repolyze.mxcorp.in) — repository analysis tool.
+- [Hemingway Editor](https://hemingwayapp.com) — web-based writing editor that highlights readability issues and makes copy clearer and more concise.
 
 <h3 id="apis--backend">APIs & Backend</h3>
 
@@ -345,6 +346,8 @@
 - [Class Central](https://classcentral.com) — search engine and aggregator for online courses and MOOCs.
 - [Skill-Lync Free Resources](https://resources.skill-lync.com) — engineering resources covering design, CAE, EV technology, and CFD.
 - [Hacking with Swift](https://www.hackingwithswift.com) — free iOS development courses, including 100 Days of SwiftUI.
+- [Khan Academy](https://khanacademy.org) — free courses, lessons, and practice across math, science, computing, economics, and more.
+- [Desmos](https://desmos.com) — free graphing calculator and interactive math tools.
 
 ---
 
@@ -417,6 +420,7 @@
 - [Hallmark](https://github.com/Nutlope/hallmark) — Open-source AI-powered tool for creating and editing presentations.
 - [Kilobat CLI](https://github.com/seifip/kilobat-cli) — A macOS CLI for network diagnostics, DNS troubleshooting, and connectivity analysis.
 - [Badges4\-README\.md\-Profile](https://github.com/alexandresanlim/Badges4-README.md-Profile) — A comprehensive collection of ready\-to\-use badges for GitHub profile READMEs\.
+- [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) — community document management system that scans, organizes, indexes, and archives physical documents.
 
 ---
 
