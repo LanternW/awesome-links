@@ -520,7 +520,7 @@
   <a href="https://github.com/nikomarinovic"><img src=".github/avatars/nikomarinovic.svg" width="64" height="64" alt="nikomarinovic" title="nikomarinovic" /></a>
   <a href="https://github.com/Berry-hcy"><img src=".github/avatars/Berry-hcy.svg" width="64" height="64" alt="Berry-hcy" title="Berry-hcy" /></a>
   <a href="https://github.com/SSShooter"><img src=".github/avatars/SSShooter.svg" width="64" height="64" alt="SSShooter" title="SSShooter" /></a>
-  <a href="https://github.com/maximiliangranser"><img src=".github/avatars/maximiliangranser.svg" width="64" height="64" alt="maximiliangranser" title="maximiliangranser" /></a>
+  <a href="https://github.com/itsloukman"><img src=".github/avatars/itsloukman.svg" width="64" height="64" alt="itsloukman" title="itsloukman" /></a>
   <a href="https://github.com/pacocartones"><img src=".github/avatars/pacocartones.svg" width="64" height="64" alt="pacocartones" title="pacocartones" /></a>
   <a href="https://github.com/pranshuchittora"><img src=".github/avatars/pranshuchittora.svg" width="64" height="64" alt="pranshuchittora" title="pranshuchittora" /></a>
   <a href="https://github.com/stewones"><img src=".github/avatars/stewones.svg" width="64" height="64" alt="stewones" title="stewones" /></a>
