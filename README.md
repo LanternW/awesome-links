@@ -526,6 +526,7 @@
   <a href="https://github.com/pranshuchittora"><img src=".github/avatars/pranshuchittora.svg" width="64" height="64" alt="pranshuchittora" title="pranshuchittora" /></a>
   <a href="https://github.com/stewones"><img src=".github/avatars/stewones.svg" width="64" height="64" alt="stewones" title="stewones" /></a>
   <a href="https://github.com/levindong2026"><img src=".github/avatars/levindong2026.svg" width="64" height="64" alt="levindong2026" title="levindong2026" /></a>
+  <a href="https://github.com/pluginmd"><img src=".github/avatars/pluginmd.svg" width="64" height="64" alt="pluginmd" title="pluginmd" /></a>
   <a href="https://github.com/ViggoZ"><img src=".github/avatars/ViggoZ.svg" width="64" height="64" alt="ViggoZ" title="ViggoZ" /></a>
   <a href="https://github.com/andsnw"><img src=".github/avatars/andsnw.svg" width="64" height="64" alt="andsnw" title="andsnw" /></a>
   <a href="https://github.com/cooldk"><img src=".github/avatars/cooldk.svg" width="64" height="64" alt="cooldk" title="cooldk" /></a>
