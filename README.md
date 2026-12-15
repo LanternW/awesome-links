@@ -538,6 +538,7 @@
   <a href="https://github.com/swswordholy-tech"><img src=".github/avatars/swswordholy-tech.svg" width="64" height="64" alt="swswordholy-tech" title="swswordholy-tech" /></a>
   <a href="https://github.com/tumingke0"><img src=".github/avatars/tumingke0.svg" width="64" height="64" alt="tumingke0" title="tumingke0" /></a>
   <a href="https://github.com/seifip"><img src=".github/avatars/seifip.svg" width="64" height="64" alt="seifip" title="seifip" /></a>
+  <a href="https://github.com/khk11030808-cmd"><img src=".github/avatars/khk11030808-cmd.svg" width="64" height="64" alt="khk11030808-cmd" title="khk11030808-cmd" /></a>
   <a href="https://github.com/moonlitnayeem-p"><img src=".github/avatars/moonlitnayeem-p.svg" width="64" height="64" alt="moonlitnayeem-p" title="moonlitnayeem-p" /></a>
   <a href="https://github.com/saqibramzan4868-lab"><img src=".github/avatars/saqibramzan4868-lab.svg" width="64" height="64" alt="saqibramzan4868-lab" title="saqibramzan4868-lab" /></a>
   <a href="https://github.com/chcbz"><img src=".github/avatars/chcbz.svg" width="64" height="64" alt="chcbz" title="chcbz" /></a>
