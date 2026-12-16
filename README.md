@@ -539,6 +539,7 @@
   <a href="https://github.com/ViggoZ"><img src=".github/avatars/ViggoZ.svg" width="64" height="64" alt="ViggoZ" title="ViggoZ" /></a>
   <a href="https://github.com/andsnw"><img src=".github/avatars/andsnw.svg" width="64" height="64" alt="andsnw" title="andsnw" /></a>
   <a href="https://github.com/cooldk"><img src=".github/avatars/cooldk.svg" width="64" height="64" alt="cooldk" title="cooldk" /></a>
+  <a href="https://github.com/gaultier-1337"><img src=".github/avatars/gaultier-1337.svg" width="64" height="64" alt="gaultier-1337" title="gaultier-1337" /></a>
   <a href="https://github.com/justproject1"><img src=".github/avatars/justproject1.svg" width="64" height="64" alt="justproject1" title="justproject1" /></a>
   <a href="https://github.com/leoncar2708"><img src=".github/avatars/leoncar2708.svg" width="64" height="64" alt="leoncar2708" title="leoncar2708" /></a>
   <a href="https://github.com/poirot1226"><img src=".github/avatars/poirot1226.svg" width="64" height="64" alt="poirot1226" title="poirot1226" /></a>
