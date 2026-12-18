@@ -602,11 +602,11 @@
 <!-- CONTRIBUTORS:START -->
 <p align="center">
   <a href="https://github.com/nikomarinovic"><img src=".github/avatars/nikomarinovic.svg" width="64" height="64" alt="nikomarinovic" title="nikomarinovic" /></a>
+  <a href="https://github.com/LanternW"><img src=".github/avatars/LanternW.svg" width="64" height="64" alt="LanternW" title="LanternW" /></a>
   <a href="https://github.com/Berry-hcy"><img src=".github/avatars/Berry-hcy.svg" width="64" height="64" alt="Berry-hcy" title="Berry-hcy" /></a>
   <a href="https://github.com/SSShooter"><img src=".github/avatars/SSShooter.svg" width="64" height="64" alt="SSShooter" title="SSShooter" /></a>
   <a href="https://github.com/gentil-m"><img src=".github/avatars/gentil-m.svg" width="64" height="64" alt="gentil-m" title="gentil-m" /></a>
   <a href="https://github.com/JerryLiang"><img src=".github/avatars/JerryLiang.svg" width="64" height="64" alt="JerryLiang" title="JerryLiang" /></a>
-  <a href="https://github.com/LanternW"><img src=".github/avatars/LanternW.svg" width="64" height="64" alt="LanternW" title="LanternW" /></a>
   <a href="https://github.com/itsloukman"><img src=".github/avatars/itsloukman.svg" width="64" height="64" alt="itsloukman" title="itsloukman" /></a>
   <a href="https://github.com/pacocartones"><img src=".github/avatars/pacocartones.svg" width="64" height="64" alt="pacocartones" title="pacocartones" /></a>
   <a href="https://github.com/pranshuchittora"><img src=".github/avatars/pranshuchittora.svg" width="64" height="64" alt="pranshuchittora" title="pranshuchittora" /></a>
