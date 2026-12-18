@@ -638,6 +638,7 @@
   <a href="https://github.com/Hinstein"><img src=".github/avatars/Hinstein.svg" width="64" height="64" alt="Hinstein" title="Hinstein" /></a>
   <a href="https://github.com/lamama9"><img src=".github/avatars/lamama9.svg" width="64" height="64" alt="lamama9" title="lamama9" /></a>
   <a href="https://github.com/SebastiaanBoon"><img src=".github/avatars/SebastiaanBoon.svg" width="64" height="64" alt="SebastiaanBoon" title="SebastiaanBoon" /></a>
+  <a href="https://github.com/snapshrink-tools"><img src=".github/avatars/snapshrink-tools.svg" width="64" height="64" alt="snapshrink-tools" title="snapshrink-tools" /></a>
   <a href="https://github.com/kommaks-i"><img src=".github/avatars/kommaks-i.svg" width="64" height="64" alt="kommaks-i" title="kommaks-i" /></a>
   <a href="https://github.com/swswordholy-tech"><img src=".github/avatars/swswordholy-tech.svg" width="64" height="64" alt="swswordholy-tech" title="swswordholy-tech" /></a>
   <a href="https://github.com/songwenlei"><img src=".github/avatars/songwenlei.svg" width="64" height="64" alt="songwenlei" title="songwenlei" /></a>
