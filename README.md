@@ -576,6 +576,7 @@
 - [Free Signature Generator](https://free-signature-generator.web-free.site/) — Draw or type a signature, download it as a transparent PNG, and place it on a PDF to sign it, all in the browser with no upload and no account.
 - [vivyTV](https://vivyv.com) — A small anime streaming site I built myself.
 - [Sternzeichenrechner Daten](https://sternzeichenrechner.de/daten) — Open CSV files on births per day in Germany 2014 to 2025, full moon dates, retrograde periods and the solar eclipse of 2 August 2027.
+- [SpokesX Video Transcript & SRT/VTT Converter](https://www.spokesx.com/tools/video-transcript-srt-vtt-converter) — free browser tool to convert captions between SubRip SRT and WebVTT, shift timestamps by milliseconds, extract plain-text transcripts, and check WCAG 2.2 audio description pause gaps locally with no signup or upload.
 
 ---
 
