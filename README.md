@@ -253,6 +253,7 @@
 - [Cobalt](https://cobalt.tools) — free, open-source tool for downloading video and audio from social platforms and websites.
 - [Repolyze](https://repolyze.mxcorp.in) — repository analysis tool.
 - [Hemingway Editor](https://hemingwayapp.com) — web-based writing editor that highlights readability issues and makes copy clearer and more concise.
+- [SpokesX Video Embed & Lite Facade Generator](https://www.spokesx.com/tools/video-embed-facade-cwv-generator) — free browser tool to compare iframe, click-to-play facade, and HTML5 video Core Web Vitals payload and export zero-CLS embed code.
 
 <h3 id="apis--backend">APIs & Backend</h3>
 
@@ -364,6 +365,7 @@
 - [Glassmorphism Generator](https://hype4.academy/tools/glassmorphism-generator) — visual glassmorphism generator with adjustable blur, refraction, and depth.
 - [Photo Tool Shed Color Palette Generator](https://phototoolshed.com/color-palette-generator/) — Extract a set of colors from a reference image in the browser.
 - [Placeholder Contrast After Opacity](https://kit.chcbz.net/tools/wcag-placeholder-alpha-contrast-readback/) — Check how placeholder color alpha and opacity combine over a solid field background, and compare the resulting color contrast with 4.5:1 for normal text.
+- [SpokesX Video Thumbnail Contrast Checker](https://www.spokesx.com/tools/video-thumbnail-poster-contrast-checker) — free browser tool to check WCAG 2.1 and 2.2 thumbnail text contrast over semi-transparent scrims and preview six social crop safe zones.
 
 <h3 id="animation--motion">Animation & Motion</h3>
 
