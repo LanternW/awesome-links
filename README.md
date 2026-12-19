@@ -626,6 +626,7 @@
   <a href="https://github.com/gaultier-1337"><img src=".github/avatars/gaultier-1337.svg" width="64" height="64" alt="gaultier-1337" title="gaultier-1337" /></a>
   <a href="https://github.com/justproject1"><img src=".github/avatars/justproject1.svg" width="64" height="64" alt="justproject1" title="justproject1" /></a>
   <a href="https://github.com/seifip"><img src=".github/avatars/seifip.svg" width="64" height="64" alt="seifip" title="seifip" /></a>
+  <a href="https://github.com/SatoMini"><img src=".github/avatars/SatoMini.svg" width="64" height="64" alt="SatoMini" title="SatoMini" /></a>
   <a href="https://github.com/sternzeichenrechner"><img src=".github/avatars/sternzeichenrechner.svg" width="64" height="64" alt="sternzeichenrechner" title="sternzeichenrechner" /></a>
   <a href="https://github.com/BlueSkyID666"><img src=".github/avatars/BlueSkyID666.svg" width="64" height="64" alt="BlueSkyID666" title="BlueSkyID666" /></a>
   <a href="https://github.com/CJinTheLoop"><img src=".github/avatars/CJinTheLoop.svg" width="64" height="64" alt="CJinTheLoop" title="CJinTheLoop" /></a>
@@ -639,7 +640,6 @@
   <a href="https://github.com/Hinstein"><img src=".github/avatars/Hinstein.svg" width="64" height="64" alt="Hinstein" title="Hinstein" /></a>
   <a href="https://github.com/lamama9"><img src=".github/avatars/lamama9.svg" width="64" height="64" alt="lamama9" title="lamama9" /></a>
   <a href="https://github.com/SebastiaanBoon"><img src=".github/avatars/SebastiaanBoon.svg" width="64" height="64" alt="SebastiaanBoon" title="SebastiaanBoon" /></a>
-  <a href="https://github.com/snapshrink-tools"><img src=".github/avatars/snapshrink-tools.svg" width="64" height="64" alt="snapshrink-tools" title="snapshrink-tools" /></a>
   <a href="https://github.com/kommaks-i"><img src=".github/avatars/kommaks-i.svg" width="64" height="64" alt="kommaks-i" title="kommaks-i" /></a>
   <a href="https://github.com/swswordholy-tech"><img src=".github/avatars/swswordholy-tech.svg" width="64" height="64" alt="swswordholy-tech" title="swswordholy-tech" /></a>
   <a href="https://github.com/songwenlei"><img src=".github/avatars/songwenlei.svg" width="64" height="64" alt="songwenlei" title="songwenlei" /></a>
