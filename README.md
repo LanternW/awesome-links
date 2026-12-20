@@ -627,6 +627,7 @@
   <a href="https://github.com/cooldk"><img src=".github/avatars/cooldk.svg" width="64" height="64" alt="cooldk" title="cooldk" /></a>
   <a href="https://github.com/gaultier-1337"><img src=".github/avatars/gaultier-1337.svg" width="64" height="64" alt="gaultier-1337" title="gaultier-1337" /></a>
   <a href="https://github.com/seifip"><img src=".github/avatars/seifip.svg" width="64" height="64" alt="seifip" title="seifip" /></a>
+  <a href="https://github.com/uda-eth"><img src=".github/avatars/uda-eth.svg" width="64" height="64" alt="uda-eth" title="uda-eth" /></a>
   <a href="https://github.com/SatoMini"><img src=".github/avatars/SatoMini.svg" width="64" height="64" alt="SatoMini" title="SatoMini" /></a>
   <a href="https://github.com/sternzeichenrechner"><img src=".github/avatars/sternzeichenrechner.svg" width="64" height="64" alt="sternzeichenrechner" title="sternzeichenrechner" /></a>
   <a href="https://github.com/BlueSkyID666"><img src=".github/avatars/BlueSkyID666.svg" width="64" height="64" alt="BlueSkyID666" title="BlueSkyID666" /></a>
