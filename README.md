@@ -639,8 +639,8 @@
   <a href="https://github.com/andsnw"><img src=".github/avatars/andsnw.svg" width="64" height="64" alt="andsnw" title="andsnw" /></a>
   <a href="https://github.com/liu-cn"><img src=".github/avatars/liu-cn.svg" width="64" height="64" alt="liu-cn" title="liu-cn" /></a>
   <a href="https://github.com/seifip"><img src=".github/avatars/seifip.svg" width="64" height="64" alt="seifip" title="seifip" /></a>
-  <a href="https://github.com/IvanRichter"><img src=".github/avatars/IvanRichter.svg" width="64" height="64" alt="IvanRichter" title="IvanRichter" /></a>
   <a href="https://github.com/bitpont"><img src=".github/avatars/bitpont.svg" width="64" height="64" alt="bitpont" title="bitpont" /></a>
+  <a href="https://github.com/IvanRichter"><img src=".github/avatars/IvanRichter.svg" width="64" height="64" alt="IvanRichter" title="IvanRichter" /></a>
   <a href="https://github.com/SatoMini"><img src=".github/avatars/SatoMini.svg" width="64" height="64" alt="SatoMini" title="SatoMini" /></a>
   <a href="https://github.com/sternzeichenrechner"><img src=".github/avatars/sternzeichenrechner.svg" width="64" height="64" alt="sternzeichenrechner" title="sternzeichenrechner" /></a>
   <a href="https://github.com/BlueSkyID666"><img src=".github/avatars/BlueSkyID666.svg" width="64" height="64" alt="BlueSkyID666" title="BlueSkyID666" /></a>
